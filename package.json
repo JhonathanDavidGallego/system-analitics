@@ -1,0 +1,20 @@
+{
+  "name": "system-analitics",
+  "version": "1.0.0",
+  "description": "Proyecto integrador Node.js: console, process, os, timers, fs + chalk",
+  "main": "src/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/app.js",
+    "cli": "node src/cli-tool.js",
+    "registro": "node src/registro-sistema.js",
+    "monitor": "node src/system-monitor.js",
+    "analytics": "node src/analytics.js"
+  },
+  "keywords": ["nodejs","logger","cli","monitor","fs","os","timers"],
+  "author": "Aprendiz",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
